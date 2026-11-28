@@ -1,0 +1,11 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# dbt
+dbt/target/
+dbt/logs/
